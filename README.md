@@ -2,6 +2,10 @@
 
 Sistem manajemen kehadiran berbasis web untuk institusi pendidikan. Source code ini telah dibuat generik agar dapat digunakan sebagai dasar pengembangan dan demonstrasi.
 
+## NOTED!!!!
+Untuk kelas hanya ada "TJKT" "DKV" dan "RPL"
+Jika ingin custom kelas sendiri bisa custom melalui VS CODE
+
 ## Fitur
 - Login dan hak akses administrator, guru, dan siswa
 - Pengelolaan data akun, guru, siswa, dan kelas
