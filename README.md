@@ -23,8 +23,8 @@ HTML, CSS, JavaScript, PHP, dan MySQL.
 7. Jalankan proyek melalui server lokal yang mendukung PHP.
 
 ## Akun demo instalasi baru
-- **Username:** `admin.demo`
-- **Password:** `DemoAbsensi2026!`
+- **Username:** `admin`
+- **Password:** `Admin12345`
 
 Akun tersebut dibuat oleh `backend/demo-admin.sql` dan hanya berlaku setelah file SQL itu diimpor ke database baru. Jika sebelumnya sudah mengimpor `schema.sql` versi lama, jalankan `backend/migrate.sql` (sintaks MariaDB, bawaan XAMPP).
 
